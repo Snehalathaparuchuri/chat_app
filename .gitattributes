@@ -1,0 +1,11 @@
+# Enforce LF line endings
+* text=auto eol=lf
+
+# Explicit rules for important files
+*.js text eol=lf
+*.ts text eol=lf
+*.json text eol=lf
+*.css text eol=lf
+*.html text eol=lf
+*.py text eol=lf
+*.md text eol=lf
